@@ -1,0 +1,31 @@
+# Enforce LF for text files typically used in Flutter projects
+* text=auto
+
+# Dart files should use LF
+*.dart text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.sh  text eol=lf
+
+# Batch/PowerShell scripts should use CRLF
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+
+# Prevent normalization for some files
+*.lock -text
+
+# Ensure markdown is treated as text
+*.md text eol=lf
+
+# Reduce diffs for generated iOS/Android files
+Pods/**/* -text
+android/local.properties -text
+ios/Flutter/Flutter.framework -text
